@@ -21,7 +21,7 @@ heroku3
 
 # --- Telegram & Media libs ---
 kurigram>=2.2.17
-py-tgcalls
+py-tgcalls==0.9.7
 ntgcalls>=1.0.7
 spotipy
 unidecode
