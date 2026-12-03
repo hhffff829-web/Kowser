@@ -35,3 +35,4 @@ yt-dlp
 youtube-search-python
 py-yt-search
 httpx[http2]
+
